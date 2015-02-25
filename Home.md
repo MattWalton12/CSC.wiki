@@ -81,10 +81,10 @@ The class file can be found [here](https://github.com/MattWalton12/CSC/blob/mast
 The structure of the object returned from the get function is as follows
 
 Message
- ` name (Name of player who sent message)
+  name (Name of player who sent message)
   server (ID of server which sent message)
   time (Time message was received)
-  message (Message text)`
+  message (Message text)
 
 ####Additional functions
 
