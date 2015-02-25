@@ -71,3 +71,29 @@ The class file can be found [here](https://github.com/MattWalton12/CSC/blob/mast
 2. The CSC port of the remote server.
 3. The password of the remote server.
 4. The ID that will show up in the chat , use "" to not use an ID.
+
+`$chat->send("Matt", "Hello world!");` - Sends the message Hello world! with the player name of Matt into the chat on the remote server, you can also specify "" as the first parameter to get rid of the name.
+
+`$chat->get(5);` - Gets the last 5 messages on the server, return type is object.
+
+####Chat Get Object:
+
+The structure of the object returned from the get function is as follows
+
+Message
+` > name (Name of player who sent message)`
+ `> server (ID of server which sent message)`
+ `> time (Time message was received)`
+ `> message (Message text)`
+
+####Additional functions
+
+I added some additional functions to make it easy to communicate with multiple servers without creating multiple php objects.
+
+**$chat->setHost($HOST)** - Update the host/IP of the remote server.
+
+**$chat->setPort($PORT)** - Update the port of the remote server.
+
+**$chat->setPassword($PASSWORD)** - Update the password of the remote server.
+
+**$chat->setID($ID)** - Update the ID
