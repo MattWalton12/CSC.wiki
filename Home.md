@@ -84,7 +84,7 @@ Message
  > name (Name of player who sent message)
  > server (ID of server which sent message)
  > time (Time message was received)
- > message (Message text)`
+ > message (Message text)
 
 ####Additional functions
 
