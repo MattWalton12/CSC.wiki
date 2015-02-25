@@ -15,4 +15,4 @@ This addon **REQUIRES** [gmsv_glsock2](http://facepunch.com/showthread.php?t=123
 
 In CSC there are two configuration files, they are both located in csc/lua/csc/ in your addons folder.
 
-##Configuring sv_csc_config.lua
+####Configuring sv_csc_config.lua
