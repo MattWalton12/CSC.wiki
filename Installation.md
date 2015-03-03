@@ -46,3 +46,5 @@ You can get the RGB Color codes required from [colorspire](http://www.colorspire
 **csc.config.idcolor** - Sets the color of the ID chat tag.
 
 **csc.config.namecolor** - Sets the color of the name chat tag.
+
+Source: [http://mattwalton12.github.io/CSC/](http://mattwalton12.github.io/CSC/)
