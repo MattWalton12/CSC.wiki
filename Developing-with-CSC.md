@@ -42,3 +42,5 @@ I added some additional functions to make it easy to communicate with multiple s
 **$chat->setPassword($PASSWORD)** - Update the password of the remote server.
 
 **$chat->setID($ID)** - Update the ID
+
+Source: [http://mattwalton12.github.io/CSC/](http://mattwalton12.github.io/CSC/)
